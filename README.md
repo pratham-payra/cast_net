@@ -1,4 +1,4 @@
-# CAST-Net reproduction guide
+# CAST-Net guide
 
 This repository reproduces every simulated table in the manuscript. All
 commands run from this directory; results are written to `../results/` and
@@ -43,22 +43,6 @@ python make_figs.py
 python to_csv.py
 #    -> ../results/csv_exports/, ../data/csv_exports/
 ```
-
-## Manuscript table -> source
-
-| Manuscript table | Produced by / source file |
-|---|---|
-| `tab:regimes` (operating points) | `gen_dataset.py` stdout summary |
-| `tab:main` (main comparison) | `main.json`; LaTeX rows printed by `make_figs.py` (`table_main`); `table_main.csv` |
-| `tab:seeds` (5-seed mean +/- s.d.) | per-seed entries of `main.json` / `pred_*.npz` |
-| `tab:dm` (Diebold-Mariano) | computed from `pred_*.npz` prediction arrays |
-| `tab:ablation` (component ablation) | `ablation.json`; LaTeX rows via `make_figs.py` (`table_ablation`) |
-| `tab:robust` (corrupted-input robustness) | `robust.json` |
-| `tab:agg` (aggregation sensitivity) | `agg5.json` |
-| `tab:params` (parameter counts, train time) | `make_figs.py` (`table_params`); `model_*.pt` |
-| `tab:planfed` / transfer | `transfer.json`, `transfer_windows.npz` |
-| linkwise / phase-transition tables | `table_linkwise.csv`, `table_phasetrans.csv` |
-| `tab:field` (Bidhannagar field study) | **not reproducible** - raw field counts are not public; see the availability statement in the manuscript |
 
 ## Smoke tests
 
